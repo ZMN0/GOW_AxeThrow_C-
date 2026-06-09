@@ -1,0 +1,13 @@
+[6088:11012:0608/142324.745:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[6088:6876:0608/142324.781:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[6088:11012:0608/142324.798:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[19944:8388:0608/142329.179:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4469D358774CB2BA2FDE055CFB89D2E5 will be ignored
+[6088:11012:0608/151859.697:ERROR:device_event_log_impl.cc(196)] [15:18:59.409] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21056:33396:0608/161412.806:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
+[6088:11012:0608/161756.368:ERROR:network_service_instance_impl.cc(608)] Network service crashed, restarting service.
+[6088:11012:0608/161756.376:WARNING:sad_tab.cc(255)] Tab Killed: https://editor.unrealengine.com/
+[6088:11012:0608/161756.703:ERROR:gpu_process_host.cc(1007)] GPU process exited unexpectedly: exit_code=1
+[6088:11012:0608/161756.703:WARNING:gpu_process_host.cc(1441)] The GPU process has crashed 1 time(s)
+[6088:11012:0608/161757.370:WARNING:gpu_process_host.cc(1029)] Reinitialized the GPU process after a crash. The reported initialization time was 283 ms
+[6088:11012:0608/161853.050:ERROR:device_event_log_impl.cc(196)] [16:18:52.912] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[6088:11012:0608/172754.878:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

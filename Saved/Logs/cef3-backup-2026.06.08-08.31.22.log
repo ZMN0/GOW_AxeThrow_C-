@@ -1,0 +1,10 @@
+[4820:9092:0608/120109.332:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[4820:34304:0608/120109.669:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[4820:9092:0608/120109.791:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[1096:4996:0608/120124.528:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-95E1B7538FA8621E3B299C85CA4E4088 will be ignored
+[18344:17968:0608/120124.678:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 15
+[18344:17968:0608/120129.146:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 31
+[4820:9092:0608/124040.606:ERROR:device_event_log_impl.cc(196)] [12:40:40.328] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18344:17968:0608/124548.256:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 11
+[4820:9092:0608/132545.191:ERROR:device_event_log_impl.cc(196)] [13:25:45.112] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[4820:9092:0608/140122.199:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

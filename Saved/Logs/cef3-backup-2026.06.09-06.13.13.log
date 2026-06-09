@@ -1,0 +1,26 @@
+[21300:17964:0609/114051.346:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21300:4004:0609/114051.408:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[21300:17964:0609/114051.440:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[3512:30768:0609/114059.290:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9403DFF9AECF40AD70686212565E55CB will be ignored
+[21300:12208:0609/114101.299:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[33036:6940:0609/114101.716:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 21
+[21300:17964:0609/114101.958:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[21300:17964:0609/114101.958:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[21300:17964:0609/114101.958:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[21300:17964:0609/114101.958:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[21300:12208:0609/114101.963:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[17876:31564:0609/114105.176:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17876:31564:0609/114105.592:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17876:9024:0609/114105.609:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17876:9024:0609/114105.609:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17876:9024:0609/114105.610:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[33036:6940:0609/114105.994:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[33036:6940:0609/114106.047:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[33036:6940:0609/114106.114:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[33036:6940:0609/114106.114:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[33036:6940:0609/114106.114:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[17876:9024:0609/114106.114:WARNING:stun_port.cc(442)] Port[442a000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17876:9024:0609/114106.114:WARNING:stun_port.cc(442)] Port[442a800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17876:9024:0609/114106.114:WARNING:stun_port.cc(442)] Port[442b000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[33036:6940:0609/114312.581:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 41
+[33952:11828:0609/114313.845:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.

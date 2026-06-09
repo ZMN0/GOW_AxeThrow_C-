@@ -1,0 +1,30 @@
+[22880:21656:0609/120047.213:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22880:32780:0609/120047.255:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[22880:21656:0609/120047.276:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[240:31640:0609/120051.308:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C8E36EAAFC005CBD6304DED883FC3538 will be ignored
+[22880:34116:0609/120052.983:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[22880:21656:0609/120053.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[22880:34116:0609/120053.981:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[22880:21656:0609/120053.981:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[22880:21656:0609/120053.981:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[22880:21656:0609/120053.981:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[4760:21572:0609/120057.553:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4760:21572:0609/120057.894:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4760:22716:0609/120057.901:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4760:22716:0609/120057.901:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4760:22716:0609/120057.901:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27876:16960:0609/120057.938:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[27876:16960:0609/120057.991:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[27876:16960:0609/120057.993:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[27876:16960:0609/120057.993:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[27876:16960:0609/120057.993:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[4760:22716:0609/120057.993:WARNING:stun_port.cc(442)] Port[4d7cc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[4760:22716:0609/120057.993:WARNING:stun_port.cc(442)] Port[4d7d400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[4760:22716:0609/120057.993:WARNING:stun_port.cc(442)] Port[4d7dc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[27876:16960:0609/120305.544:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 37
+[35168:23600:0609/120306.135:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[35168:23600:0609/120306.135:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[35168:23600:0609/120306.135:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[35168:23600:0609/120306.135:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 2x2 (100% of ideal size)
+[35168:23600:0609/120307.140:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[27876:16960:0609/120344.848:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 53
